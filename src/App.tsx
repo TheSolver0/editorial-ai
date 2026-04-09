@@ -99,8 +99,8 @@ const Sidebar = ({ activeScreen, setScreen }: { activeScreen: Screen, setScreen:
             referrerPolicy="no-referrer"
           />
           <div className="flex-1 min-w-0">
-            <p className="text-sm font-semibold truncate">Alex Sterling</p>
-            <p className="text-[10px] text-on-surface-variant truncate">alex@editorial.ai</p>
+            <p className="text-sm font-semibold truncate">Eric Moukouri</p>
+            <p className="text-[10px] text-on-surface-variant truncate">eric@editorial.ai</p>
           </div>
         </div>
       </div>
@@ -156,7 +156,7 @@ const Dashboard = () => {
           <div className="relative z-10">
             <p className="text-[11px] font-bold text-primary tracking-[0.2em] uppercase mb-4">Aperçu de l'espace de travail</p>
             <h2 className="text-4xl font-bold text-on-surface leading-tight mb-6">
-              Bonjour, Alex. <br />
+              Bonjour, Evodie. <br />
               Prêt à créer votre prochain <br />
               chef-d'œuvre ?
             </h2>
@@ -733,7 +733,7 @@ export default function App() {
 
         <footer className="p-8 border-t border-outline-variant/10 flex items-center justify-between text-[11px] font-medium text-on-surface-variant">
           <div className="flex items-center gap-8">
-            <span>EDITORIAL AI © 2024</span>
+            <span>EDITORIAL AI © 2026</span>
             <button className="hover:text-on-surface transition-colors">Politique de confidentialité</button>
             <button className="hover:text-on-surface transition-colors">Conditions d'utilisation</button>
           </div>
